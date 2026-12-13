@@ -200,6 +200,10 @@ Eclipse 68k Fix is ParlorNet's own code, under the MIT license; see [LICENSE](LI
 release README carries the same text. The game's name is used only to say which program the
 patcher fixes.
 
+The MIT License covers ParlorNet's code. It doesn't cover the name ParlorNet, its icons or its
+branding, and OneInAMillion Software keeps all rights to those. If you fork ParlorNet, give it
+a new name and icon. You can (and are encouraged to) say it's based on ParlorNet.
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
